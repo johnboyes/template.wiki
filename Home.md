@@ -1,1 +1,1 @@
-Welcome to the template wiki
+[GitHub workflow](github_workflow)
