@@ -37,5 +37,9 @@
 * Pull down the latest changes from GitHub: `git pull --rebase`
 * Delete your local branch now that you are finished with it: 
   * `git branch -d your-branch-name`
-* Now, you are ready to start your next bit of work - go back to the top of this guide, and repeat :-)
+* Now you are ready to start your next bit of work - go back to the top of this guide, and repeat :-)
+
+Some tips:
+
+* `git status` and 'git branch` are safe commands that you can run at any time to give you visibility about where you are and what state your files are in.
 
