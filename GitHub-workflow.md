@@ -18,6 +18,7 @@ This is a detailed breakdown of the [GitHub Flow](https://guides.github.com/intr
 * Commit and push your work up to GitHub as often as you like ([regular commits are a good thing](https://sethrobertson.github.io/GitBestPractices/#commit)):
   * Commit locally:
     * `git status` will show which files have changed
+    * (optional) `git diff your_file_name` to review your changes before committing them
     * `git add your_file_name` (do this for each file you want to commit)
     * `git commit -m "your succinct commit message"`
   * Push your commit up to GitHub:
