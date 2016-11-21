@@ -23,5 +23,7 @@
     * the first time that you `git push` you will receive an error saying that the current branch has no upstream branch.  This is expected - simply copy in the command at the foot of the error message: ` git push --set-upstream origin your-branch-name`
     * then `git push` will work fine for any subsequent pushes to the remote branch thereafter
 * Nice work, you will now be able to see your branch on GitHub: https://github.com/MarkVee87/teamSKIM/branches
+* When you are happy with your work on the branch and are happy for it to be reviewed by your team mates:
+  * 
 
 
