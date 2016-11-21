@@ -17,6 +17,8 @@
   * Commit locally:
     * `git add your_file_name` (do this for each file you want to commit)
     * `git commit -m "your succinct commit message"`
+  * Push your commit up to GitHub:
+    * `git push`
 
 
 
