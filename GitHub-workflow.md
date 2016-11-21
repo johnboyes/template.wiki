@@ -29,5 +29,5 @@
   * This will create a [pull request (a request for others to "pull" your code and review it)](https://help.github.com/articles/about-pull-requests/)
   * The team will be notified on Slack about the pull request
   * They can then [review](https://help.github.com/articles/about-pull-request-reviews/) it 
-  * Once you have committed and pushed any changes that came out of the review(s) to the branch on GitHub, and the reviewer(s) have approved your pull request by giving it a :shipit: (`:shipit:') squirrel, you can then [navigate in GitHub to the pull request](https://github.com/MarkVee87/teamSKIM/pulls), click on it and then click on "Merge pull request"
+  * Once you have committed and pushed any changes that came out of the review(s) to the branch on GitHub, and the reviewer(s) have approved your pull request by giving it a :shipit: (`:shipit:`) squirrel, you can then [navigate in GitHub to the pull request](https://github.com/MarkVee87/teamSKIM/pulls), click on it and then click on "Merge pull request"
 
