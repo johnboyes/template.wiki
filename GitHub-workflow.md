@@ -24,6 +24,8 @@
     * then `git push` will work fine for any subsequent pushes to the remote branch thereafter
 * Nice work, you will now be able to see your branch on GitHub: https://github.com/MarkVee87/teamSKIM/branches
 * When you are happy with your work on the branch and are happy for it to be reviewed by your team mates:
-  * 
+  * [Navigate to your branch on GitHub](https://github.com/MarkVee87/teamSKIM/branches)
+  * Click on "New pull request" or "Compare & pull request" (they both do the same thing)
+  * This will create a [pull request (a request for others to "pull" your code and review it)](https://help.github.com/articles/about-pull-requests/)
 
 
