@@ -1,3 +1,5 @@
+This is a detailed breakdown of the GitHub Flow workflow - see https://guides.github.com/introduction/flow/
+
 * Open the terminal
 * [Clone the teamSKIM repository to your local machine](clone-the-GitHub-repository-to-your-local-machine) if you don't already have it
 * navigate in the terminal (using the `cd` command) into the teamSKIM directory 
