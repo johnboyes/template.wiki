@@ -1,8 +1,5 @@
 * Open the terminal
-* If you don't already have the [teamSKIM repository] on your local machine:
-  * navigate in the terminal (using `cd <directory>`) to your workspace directory in Eclipse.
-  * [clone](https://help.github.com/articles/cloning-a-repository/) the teamSKIM repository to your local machine: 
-    `git clone https://github.com/MarkVee87/teamSKIM.git`
+* [Clone the teamSKIM repository to your local machine](clone-the-GitHub-repository-to-your-local-machine) if you don't already have it
 * navigate in the terminal (using `cd <directory>`) into the teamSKIM directory 
 * verify that your local machine does not have any local changed files:
   * `git status` should say:
