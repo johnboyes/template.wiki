@@ -19,6 +19,7 @@
     * `git commit -m "your succinct commit message"`
   * Push your commit up to GitHub:
     * `git push`
-
+    * the first time that you `git push` you will receive an error saying that the current branch has no upstream branch.  This is expected - simply copy in the command at the foot of the error message: ` git push --set-upstream origin your-branch-name`
+    * then `git push` will work fine for any subsequent pushes to the remote branch thereafter
 
 
