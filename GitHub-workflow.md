@@ -12,6 +12,8 @@
   * `git branch your-branch-name`
 * switch to the new branch you have just created:
   * `git checkout your-branch-name`
+* Now you can work away on your new branch, safe in the knowledge that is nicely separated from the master branch
+* Commit and push your work up to GitHub as often as you like ([regular commits](https://sethrobertson.github.io/GitBestPractices/#commit are a good thing)):
 
 
 
