@@ -8,6 +8,10 @@
       * nothing to commit, working tree clean"
 * ensure that you have the latest changes from the GitHub repository:
   * `git pull --rebase`
+* create a new branch for the bit of work you are about to do:
+  * `git branch your-branch-name`
+* switch to the new branch you have just created:
+  * `git checkout your-branch-name`
 
 
 
