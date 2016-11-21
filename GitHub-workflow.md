@@ -15,6 +15,7 @@
 * Now you can work away on your new branch, safe in the knowledge that it is nicely separated from the master branch
 * Commit and push your work up to GitHub as often as you like ([regular commits are a good thing](https://sethrobertson.github.io/GitBestPractices/#commit)):
   * Commit locally:
+    * `git status` will show which files have changed
     * `git add your_file_name` (do this for each file you want to commit)
     * `git commit -m "your succinct commit message"`
   * Push your commit up to GitHub:
