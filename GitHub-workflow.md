@@ -1,6 +1,6 @@
 * Open the terminal
 * [Clone the teamSKIM repository to your local machine](clone-the-GitHub-repository-to-your-local-machine) if you don't already have it
-* navigate in the terminal (using `cd <directory>`) into the teamSKIM directory 
+* navigate in the terminal (using the `cd` command) into the teamSKIM directory 
 * verify that your local machine does not have any local changed files:
   * `git status` should say:
       * "On branch master
