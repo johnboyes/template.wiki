@@ -41,5 +41,5 @@
 
 Some tips:
 
-* `git status` and 'git branch` are safe commands that you can run at any time to give you visibility about where you are and what state your files are in.
+* `git status` and `git branch` are safe commands that you can run at any time to give you visibility about where you are and what state your files are in.
 
