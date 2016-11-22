@@ -14,33 +14,33 @@ This is a detailed breakdown of the [GitHub Flow](https://guides.github.com/intr
   * `git branch your-branch-name`
 * switch to the new branch you have just created:
   * `git checkout your-branch-name`
-* Now you can work away on your new branch, safe in the knowledge that it is nicely separated from the master branch
-* Commit and push your work up to GitHub as often as you like ([regular commits are a good thing](https://sethrobertson.github.io/GitBestPractices/#commit)):
-  * Commit locally:
+* now you can work away on your new branch, safe in the knowledge that it is nicely separated from the master branch
+* commit and push your work up to GitHub as often as you like ([regular commits are a good thing](https://sethrobertson.github.io/GitBestPractices/#commit)):
+  * commit locally:
     * `git status` will show which files have changed
     * (optional) `git diff your_file_name` to review your changes before committing them
     * `git add your_file_name` (do this for each file you want to commit)
     * `git commit -m "your succinct commit message"`
-  * Push your commit up to GitHub:
+  * push your commit up to GitHub:
     * `git push`
     * the first time that you `git push` you will receive an error saying that the current branch has no upstream branch.  This is expected - simply copy in the command at the foot of the error message: ` git push --set-upstream origin your-branch-name`
     * then `git push` will work fine for any subsequent pushes to the remote branch thereafter
-* You will now be able to see your branch on GitHub: https://github.com/MarkVee87/teamSKIM/branches
-* When you are happy with your work on the branch and are happy for it to be reviewed by your team mates:
-  * [Navigate to your branch on GitHub](https://github.com/MarkVee87/teamSKIM/branches)
-  * Click on "*New pull request*" or "*Compare & pull request*" (they both do the same thing)
-  * This will create a [pull request (a request for others to "pull" your code and review it)](https://help.github.com/articles/about-pull-requests/)
-  * The team will be notified on Slack about the pull request
-  * They can then [review](https://help.github.com/articles/about-pull-request-reviews/) it 
-  * Once you have committed and pushed any changes that came out of the review(s) to the branch on GitHub, and the reviewer(s) have approved your pull request by giving it a :shipit: (`:shipit:`) squirrel, you can then [navigate in GitHub to the pull request](https://github.com/MarkVee87/teamSKIM/pulls), click on it and then click on "*Merge pull request*" - this will merge your work into the master branch.
-  * Assuming there were no merge conflicts, you will see "*Pull request successfully merged and closed*", along with a message saying that your branch can now be safely deleted.
-  * Go ahead and delete the branch by clicking on "*Delete branch*"
-* Now, go back to the terminal on your local machine, and navigate to the teamSKIM folder once again
-* Return to the master branch: `git checkout master`
-* Pull down the latest changes from GitHub: `git pull --rebase`
-* Delete your local branch now that you are finished with it: 
+* you will now be able to see your branch on GitHub: https://github.com/MarkVee87/teamSKIM/branches
+* when you are happy with your work on the branch and are happy for it to be reviewed by your team mates:
+  * [navigate to your branch on GitHub](https://github.com/MarkVee87/teamSKIM/branches)
+  * click on "*New pull request*" or "*Compare & pull request*" (they both do the same thing)
+  * this will create a [pull request (a request for others to "pull" your code and review it)](https://help.github.com/articles/about-pull-requests/)
+  * the team will be notified on Slack about the pull request
+  * they can then [review](https://help.github.com/articles/about-pull-request-reviews/) it 
+  * once you have committed and pushed any changes that came out of the review(s) to the branch on GitHub, and the reviewer(s) have approved your pull request by giving it a :shipit: (`:shipit:`) squirrel, you can then [navigate in GitHub to the pull request](https://github.com/MarkVee87/teamSKIM/pulls), click on it and then click on "*Merge pull request*" - this will merge your work into the master branch.
+  * assuming there were no merge conflicts, you will see "*Pull request successfully merged and closed*", along with a message saying that your branch can now be safely deleted.
+  * go ahead and delete the branch by clicking on "*Delete branch*"
+* now, go back to the terminal on your local machine, and navigate to the teamSKIM folder once again
+* return to the master branch: `git checkout master`
+* pull down the latest changes from GitHub: `git pull --rebase`
+* delete your local branch now that you are finished with it: 
   * `git branch -d your-branch-name`
-* Now you are ready to start your next bit of work - go back to the top of this guide, and repeat :-)
+* now you are ready to start your next bit of work - go back to the top of this guide, and repeat :-)
 
 Some tips:
 
