@@ -1,7 +1,7 @@
 This is a detailed breakdown of the [GitHub Flow](https://guides.github.com/introduction/flow/) workflow for teams who are new to Git/GitHub
 
 * Open the terminal
-* [Clone the teamSKIM repository to your local machine](clone-the-GitHub-repository-to-your-local-machine) if you don't already have it
+* if you don't already have it, [clone the teamSKIM repository to your local machine](clone-the-GitHub-repository-to-your-local-machine)
 * navigate in the terminal (using the `cd` command) into the teamSKIM directory 
 * verify that your local machine does not have any local changed files:
   * `git status` should say:
